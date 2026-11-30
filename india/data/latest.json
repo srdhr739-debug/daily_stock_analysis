@@ -1,10 +1,10 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30 11:06 UTC",
- "generated_at_ist": "2026-11-30 16:36 IST",
- "mode": "intraday",
- "brief": "- **Market mood: positive.** NIFTY 50 +2.12%, SENSEX +2.02%, NIFTY BANK +2.77%.\n- **Top gainer:** ICICIBANK +5.75%; **top loser:** RELIANCE +0.06%.\n- **Rupee:** USD/INR 92.2900 (-0.17%), INR stronger vs USD.\n- **Watch:** NIFTY 50: RSI overbought (≥70), 6-month high; SENSEX: RSI overbought (≥70), 6-month high; NIFTY BANK: RSI overbought (≥70), 6-month high; HDFCBANK: RSI overbought (≥70), 6-month high; ICICIBANK: RSI overbought (≥70), 6-month high, Big move today; USD/INR: RSI oversold (≤30); EUR/INR: RSI oversold (≤30), 6-month low; GBP/INR: RSI oversold (≤30), 6-month low.",
- "brief_source": "live · rule-based",
+ "generated_at": "2026-11-30 12:24 UTC",
+ "generated_at_ist": "2026-11-30 17:54 IST",
+ "mode": "daily",
+ "brief": "- **Market mood: positive.** NIFTY 50 +2.12%, SENSEX +2.02%, NIFTY BANK +2.77%.\n- **Top gainer:** ICICIBANK +5.75%; **top loser:** RELIANCE +0.06%.\n- **Rupee:** USD/INR 92.3200 (-0.14%), INR stronger vs USD.\n- **Watch:** NIFTY 50: RSI overbought (≥70), 6-month high; SENSEX: RSI overbought (≥70), 6-month high; NIFTY BANK: RSI overbought (≥70), 6-month high; HDFCBANK: RSI overbought (≥70), 6-month high; ICICIBANK: RSI overbought (≥70), 6-month high, Big move today; USD/INR: RSI oversold (≤30); EUR/INR: RSI oversold (≤30), 6-month low; GBP/INR: RSI oversold (≤30), 6-month low.",
+ "brief_source": "rule-based",
  "instruments": [
   {
    "symbol": "^NSEI",
@@ -428,13 +428,13 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 92.29000091552734,
-   "change_pct": -0.1729551405134644,
-   "change_5d_pct": -0.41327638022579105,
-   "change_1m_pct": -3.0082229410875683,
-   "ma20": 93.58817024230957,
-   "ma50": 94.78908615112304,
-   "rsi14": 27.832146292554725,
+   "close": 92.31999969482422,
+   "change_pct": -0.1405064520651922,
+   "change_5d_pct": -0.38090580797384144,
+   "change_1m_pct": -2.976695853811173,
+   "ma20": 93.58967018127441,
+   "ma50": 94.78968612670899,
+   "rsi14": 28.071103862773967,
    "high_6m": 96.87689971923828,
    "low_6m": 92.23760223388672,
    "trend": "Downtrend",
@@ -471,7 +471,7 @@
     92.80660247802734,
     92.23760223388672,
     92.44989776611328,
-    92.29000091552734
+    92.31999969482422
    ]
   },
   {
@@ -480,15 +480,15 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 100.66459655761719,
-   "change_pct": -0.6684358823193293,
-   "change_5d_pct": -0.6350950646911047,
-   "change_1m_pct": -5.378856837930924,
-   "ma20": 103.43437957763672,
-   "ma50": 105.74417175292969,
-   "rsi14": 25.358482588935374,
+   "close": 100.69249725341797,
+   "change_pct": -0.6409046563606857,
+   "change_5d_pct": -0.607554597827098,
+   "change_1m_pct": -5.352631175464029,
+   "ma20": 103.43577461242675,
+   "ma50": 105.74472976684571,
+   "rsi14": 25.466101384530305,
    "high_6m": 111.77999877929688,
-   "low_6m": 100.66459655761719,
+   "low_6m": 100.69249725341797,
    "trend": "Downtrend",
    "notes": [
     "RSI oversold (≤30)",
@@ -524,7 +524,7 @@
     101.7699966430664,
     101.0979995727539,
     101.34200286865234,
-    100.66459655761719
+    100.69249725341797
    ]
   },
   {
@@ -533,15 +533,15 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 120.5802993774414,
-   "change_pct": -0.4811250901936348,
-   "change_5d_pct": -0.5090094400197365,
-   "change_1m_pct": -5.293314042885289,
-   "ma20": 123.84725646972656,
-   "ma50": 125.72046035766601,
-   "rsi14": 25.502952492236858,
+   "close": 120.55599975585938,
+   "change_pct": -0.5011803646710056,
+   "change_5d_pct": -0.5290590951782637,
+   "change_1m_pct": -5.312399553884417,
+   "ma20": 123.84604148864746,
+   "ma50": 125.71997436523438,
+   "rsi14": 25.417642056093797,
    "high_6m": 130.59092712402344,
-   "low_6m": 120.5802993774414,
+   "low_6m": 120.55599975585938,
    "trend": "Downtrend",
    "notes": [
     "RSI oversold (≤30)",
@@ -577,7 +577,7 @@
     121.6827163696289,
     120.95227813720703,
     121.16324615478516,
-    120.5802993774414
+    120.55599975585938
    ]
   },
   {
@@ -586,13 +586,13 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 0.5775899887084961,
-   "change_pct": -0.39594514184736473,
-   "change_5d_pct": 2.3807141603654713,
-   "change_1m_pct": -4.187392764720177,
-   "ma20": 0.5864183515310287,
-   "ma50": 0.5962068402767181,
-   "rsi14": 43.080075554937615,
+   "close": 0.5781400203704834,
+   "change_pct": -0.3010934565596646,
+   "change_5d_pct": 2.478210023288918,
+   "change_1m_pct": -4.096151627188005,
+   "ma20": 0.5864458531141281,
+   "ma50": 0.5962178409099579,
+   "rsi14": 43.37903663055864,
    "high_6m": 0.61872798204422,
    "low_6m": 0.5631830096244812,
    "trend": "Downtrend",
@@ -627,7 +627,7 @@
     0.5828269720077515,
     0.5788009762763977,
     0.5798860192298889,
-    0.5775899887084961
+    0.5781400203704834
    ]
   },
   {
@@ -636,19 +636,18 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 1.0906314849853516,
-   "change_pct": -0.5998420267511517,
-   "change_5d_pct": -0.5943879477399272,
-   "change_1m_pct": -2.4724605543419043,
-   "ma20": 1.1059736132621765,
-   "ma50": 1.1175803804397584,
-   "rsi14": 29.384698545430112,
+   "close": 1.0909883975982666,
+   "change_pct": -0.5673130097597956,
+   "change_5d_pct": -0.561857145883915,
+   "change_1m_pct": -2.4405443577036,
+   "ma20": 1.1059914588928224,
+   "ma50": 1.1175875186920166,
+   "rsi14": 29.630097794807455,
    "high_6m": 1.1687841415405273,
-   "low_6m": 1.0906314849853516,
+   "low_6m": 1.090809941291809,
    "trend": "Downtrend",
    "notes": [
-    "RSI oversold (≤30)",
-    "6-month low"
+    "RSI oversold (≤30)"
    ],
    "spark": [
     1.1215791702270508,
@@ -680,7 +679,7 @@
     1.0962268114089966,
     1.097008466720581,
     1.0972130298614502,
-    1.0906314849853516
+    1.0909883975982666
    ]
   }
  ]
