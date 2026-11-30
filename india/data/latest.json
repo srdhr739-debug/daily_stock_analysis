@@ -1,10 +1,10 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30 12:24 UTC",
- "generated_at_ist": "2026-11-30 17:54 IST",
- "mode": "daily",
- "brief": "- **Market mood: positive.** NIFTY 50 +2.12%, SENSEX +2.02%, NIFTY BANK +2.77%.\n- **Top gainer:** ICICIBANK +5.75%; **top loser:** RELIANCE +0.06%.\n- **Rupee:** USD/INR 92.3200 (-0.14%), INR stronger vs USD.\n- **Watch:** NIFTY 50: RSI overbought (≥70), 6-month high; SENSEX: RSI overbought (≥70), 6-month high; NIFTY BANK: RSI overbought (≥70), 6-month high; HDFCBANK: RSI overbought (≥70), 6-month high; ICICIBANK: RSI overbought (≥70), 6-month high, Big move today; USD/INR: RSI oversold (≤30); EUR/INR: RSI oversold (≤30), 6-month low; GBP/INR: RSI oversold (≤30), 6-month low.",
- "brief_source": "rule-based",
+ "generated_at": "2026-11-30 17:08 UTC",
+ "generated_at_ist": "2026-11-30 22:38 IST",
+ "mode": "intraday",
+ "brief": "- **Market mood: positive.** NIFTY 50 +2.12%, SENSEX +2.02%, NIFTY BANK +2.77%.\n- **Top gainer:** ICICIBANK +5.75%; **top loser:** RELIANCE +0.06%.\n- **Rupee:** USD/INR 92.2900 (-0.17%), INR stronger vs USD.\n- **Watch:** NIFTY 50: RSI overbought (≥70), 6-month high; SENSEX: RSI overbought (≥70), 6-month high; NIFTY BANK: RSI overbought (≥70), 6-month high; HDFCBANK: RSI overbought (≥70), 6-month high; ICICIBANK: RSI overbought (≥70), 6-month high, Big move today; USD/INR: RSI oversold (≤30); EUR/INR: RSI oversold (≤30), 6-month low, Big move today; GBP/INR: RSI oversold (≤30), 6-month low.",
+ "brief_source": "live · rule-based",
  "instruments": [
   {
    "symbol": "^NSEI",
@@ -428,13 +428,13 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 92.31999969482422,
-   "change_pct": -0.1405064520651922,
-   "change_5d_pct": -0.38090580797384144,
-   "change_1m_pct": -2.976695853811173,
-   "ma20": 93.58967018127441,
-   "ma50": 94.78968612670899,
-   "rsi14": 28.071103862773967,
+   "close": 92.29000091552734,
+   "change_pct": -0.1729551405134644,
+   "change_5d_pct": -0.41327638022579105,
+   "change_1m_pct": -3.0082229410875683,
+   "ma20": 93.58817024230957,
+   "ma50": 94.78908615112304,
+   "rsi14": 27.832146292554725,
    "high_6m": 96.87689971923828,
    "low_6m": 92.23760223388672,
    "trend": "Downtrend",
@@ -471,7 +471,7 @@
     92.80660247802734,
     92.23760223388672,
     92.44989776611328,
-    92.31999969482422
+    92.29000091552734
    ]
   },
   {
@@ -480,19 +480,20 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 100.69249725341797,
-   "change_pct": -0.6409046563606857,
-   "change_5d_pct": -0.607554597827098,
-   "change_1m_pct": -5.352631175464029,
-   "ma20": 103.43577461242675,
-   "ma50": 105.74472976684571,
-   "rsi14": 25.466101384530305,
+   "close": 100.31610107421875,
+   "change_pct": -1.0123164782555594,
+   "change_5d_pct": -0.9790910847660483,
+   "change_1m_pct": -5.706430206857149,
+   "ma20": 103.4169548034668,
+   "ma50": 105.73720184326172,
+   "rsi14": 24.08705539837399,
    "high_6m": 111.77999877929688,
-   "low_6m": 100.69249725341797,
+   "low_6m": 100.31610107421875,
    "trend": "Downtrend",
    "notes": [
     "RSI oversold (≤30)",
-    "6-month low"
+    "6-month low",
+    "Big move today"
    ],
    "spark": [
     106.3740005493164,
@@ -524,7 +525,7 @@
     101.7699966430664,
     101.0979995727539,
     101.34200286865234,
-    100.69249725341797
+    100.31610107421875
    ]
   },
   {
@@ -533,15 +534,15 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 120.55599975585938,
-   "change_pct": -0.5011803646710056,
-   "change_5d_pct": -0.5290590951782637,
-   "change_1m_pct": -5.312399553884417,
-   "ma20": 123.84604148864746,
-   "ma50": 125.71997436523438,
-   "rsi14": 25.417642056093797,
+   "close": 120.11869812011719,
+   "change_pct": -0.8620997437899347,
+   "change_5d_pct": -0.8898773477296396,
+   "change_1m_pct": -5.655866844134949,
+   "ma20": 123.82417640686035,
+   "ma50": 125.71122833251952,
+   "rsi14": 23.97439416001636,
    "high_6m": 130.59092712402344,
-   "low_6m": 120.55599975585938,
+   "low_6m": 120.11869812011719,
    "trend": "Downtrend",
    "notes": [
     "RSI oversold (≤30)",
@@ -577,7 +578,7 @@
     121.6827163696289,
     120.95227813720703,
     121.16324615478516,
-    120.55599975585938
+    120.11869812011719
    ]
   },
   {
@@ -586,13 +587,13 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 0.5781400203704834,
-   "change_pct": -0.3010934565596646,
-   "change_5d_pct": 2.478210023288918,
-   "change_1m_pct": -4.096151627188005,
-   "ma20": 0.5864458531141281,
-   "ma50": 0.5962178409099579,
-   "rsi14": 43.37903663055864,
+   "close": 0.5777699947357178,
+   "change_pct": -0.3649035196574113,
+   "change_5d_pct": 2.412621128942516,
+   "change_1m_pct": -4.157532747885851,
+   "ma20": 0.5864273518323898,
+   "ma50": 0.5962104403972626,
+   "rsi14": 43.17746035920574,
    "high_6m": 0.61872798204422,
    "low_6m": 0.5631830096244812,
    "trend": "Downtrend",
@@ -627,7 +628,7 @@
     0.5828269720077515,
     0.5788009762763977,
     0.5798860192298889,
-    0.5781400203704834
+    0.5777699947357178
    ]
   },
   {
@@ -636,18 +637,19 @@
    "group": "forex",
    "ok": true,
    "date": "2026-11-30",
-   "close": 1.0909883975982666,
-   "change_pct": -0.5673130097597956,
-   "change_5d_pct": -0.561857145883915,
-   "change_1m_pct": -2.4405443577036,
-   "ma20": 1.1059914588928224,
-   "ma50": 1.1175875186920166,
-   "rsi14": 29.630097794807455,
+   "close": 1.087074637413025,
+   "change_pct": -0.924013128945933,
+   "change_5d_pct": -0.91857683717812,
+   "change_1m_pct": -2.790524535336314,
+   "ma20": 1.1057957708835602,
+   "ma50": 1.1175092434883118,
+   "rsi14": 27.144314925833683,
    "high_6m": 1.1687841415405273,
-   "low_6m": 1.090809941291809,
+   "low_6m": 1.087074637413025,
    "trend": "Downtrend",
    "notes": [
-    "RSI oversold (≤30)"
+    "RSI oversold (≤30)",
+    "6-month low"
    ],
    "spark": [
     1.1215791702270508,
@@ -679,7 +681,7 @@
     1.0962268114089966,
     1.097008466720581,
     1.0972130298614502,
-    1.0909883975982666
+    1.087074637413025
    ]
   }
  ]
